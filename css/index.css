@@ -1,0 +1,52 @@
+/* Botones toggle estilo Bootstrap */
+.btn-check + .btn {
+  margin: 2px;
+}
+
+/* Estilo general de cada sección */
+.seccion-form {
+  background-color: #ffffff;
+  border: 1px solid #dee2e6;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+/* Títulos de sección */
+.seccion-form h3 {
+  background-color: #e9ecef;
+  padding: 10px 15px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+/* Estilo familiares */
+.familiar {
+  background-color: #f8f9fa;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ced4da;
+}
+
+.familiar h5 {
+  margin: 0;
+}
+
+.familiar .eliminarFamiliar {
+  height: 30px;
+  padding: 0 10px;
+}
+
+/* Inputs y selects con sombra ligera */
+.form-control, .form-select {
+  box-shadow: inset 0 1px 2px rgba(0,0,0,0.075);
+}
+
+/* Botón principal */
+.btn-success {
+  width: 100%;
+  font-weight: bold;
+  font-size: 1.1rem;
+}

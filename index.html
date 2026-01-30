@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario Registro de Alumnos</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body class="bg-light">
+
+<div class="container py-5">
+  <h1 class="mb-4 text-center">Formulario de Registro de Alumno</h1>
+
+  <form id="formularioAlumno" class="bg-white p-4 rounded shadow">
+
+    <!-- 1. DATOS DEL ALUMNO -->
+    <div class="seccion-form">
+      <h3>Datos del Alumno</h3>
+      <div class="mb-3">
+        <label class="form-label">Nombre</label>
+        <input type="text" class="form-control" id="nombreAlumno" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Apellidos</label>
+        <input type="text" class="form-control" id="apellidosAlumno" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">NIF</label>
+        <input type="text" class="form-control" id="nifAlumno" required placeholder="Ejemplo: 12345678A">
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Lengua materna</label>
+        <select class="form-select" id="lenguaMaternaAlumno" required>
+          <option value="" selected disabled>Seleccione una opción</option>
+        </select>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Idiomas conocidos:</label>
+        <div id="idiomasAlumno" class="btn-group" role="group"></div>
+      </div>
+    </div>
+
+    <!-- 2. FAMILIARES -->
+    <div class="seccion-form" id="seccionFamiliares">
+      <h3>Familiares Asociados</h3>
+      <div id="familiaresContainer"></div>
+      <button type="button" class="btn btn-primary mt-2" id="agregarFamiliar">Agregar Familiar</button>
+    </div>
+
+    <!-- 3. DIRECCIÓN ACTUAL -->
+    <div class="seccion-form">
+      <h3>Dirección Actual</h3>
+      <div class="mb-3">
+        <label class="form-label">País</label>
+        <select class="form-select" id="paisAlumno" required>
+          <option value="" selected disabled>Seleccione una opción</option>
+        </select>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Ciudad</label>
+        <select class="form-select" id="ciudadAlumno" required>
+          <option value="" selected disabled>Seleccione una opción</option>
+        </select>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Población</label>
+        <select class="form-select" id="poblacionAlumno" required>
+          <option value="" selected disabled>Seleccione una opción</option>
+        </select>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Dirección completa</label>
+        <input type="text" class="form-control" id="direccionAlumno" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Código Postal</label>
+        <input type="text" class="form-control" id="cpAlumno" required placeholder="Ejemplo: 28001">
+      </div>
+    </div>
+
+    <!-- 4. DATOS ACADÉMICOS -->
+    <div class="seccion-form">
+      <h3>Datos Académicos</h3>
+      <div class="mb-3">
+        <label class="form-label">Colegio de procedencia</label>
+        <input type="text" class="form-control" id="colegioAlumno" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Nivel de estudios alcanzado</label>
+        <select class="form-select" id="nivelAlcanzado" required>
+          <option value="" selected disabled>Seleccione una opción</option>
+        </select>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Idiomas estudiados:</label>
+        <div id="idiomasEstudiados" class="btn-group" role="group"></div>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Nivel de estudio solicitado</label>
+        <select class="form-select" id="nivelSolicitado" required>
+          <option value="" selected disabled>Seleccione una opción</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- 5. INFORMACIÓN MÉDICA -->
+    <div class="seccion-form">
+      <h3>Información Médica</h3>
+      <div class="mb-3">
+        <label class="form-label">Alergias:</label>
+        <div id="alergias" class="btn-group" role="group"></div>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Medicación actual</label>
+        <input type="text" class="form-control" id="medicacion">
+      </div>
+    </div>
+
+    <button type="submit" class="btn btn-success mt-3">Registrar Alumno</button>
+  </form>
+</div>
+
+<!-- Modal Resumen -->
+<div class="modal fade" id="modalResumen" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Resumen del Alumno</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body" id="resumenAlumno"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/index.js"></script>
+</body>
+</html>

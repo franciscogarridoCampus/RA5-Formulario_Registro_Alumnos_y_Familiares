@@ -1,0 +1,24 @@
+{
+  "lenguas": ["Español", "Inglés", "Francés", "Alemán", "Chino"],
+  "idiomas": ["Español", "Inglés", "Francés", "Alemán", "Chino", "Italiano"],
+  "profesiones": ["Profesor", "Médico", "Ingeniero", "Abogado", "Comerciante"],
+  "niveles_estudio": ["Primaria", "Secundaria", "Bachillerato", "Grado Medio", "Grado Superior", "Universidad"],
+  "alergias": ["Polen", "Polvo", "Mariscos", "Lácteos", "Gluten"],
+  "paises": ["España", "Francia", "Alemania"],
+  "ciudades": {
+    "España": ["Madrid", "Barcelona", "Valencia"],
+    "Francia": ["París", "Lyon", "Marsella"],
+    "Alemania": ["Berlín", "Múnich", "Hamburgo"]
+  },
+  "poblaciones": {
+    "Madrid": ["Centro", "Salamanca", "Chamartín"],
+    "Barcelona": ["Eixample", "Gracia", "Sants"],
+    "Valencia": ["Ciutat Vella", "Ruzafa"],
+    "París": ["Montmartre", "Le Marais"],
+    "Lyon": ["Presqu'île", "Croix-Rousse"],
+    "Marsella": ["Le Panier", "La Joliette"],
+    "Berlín": ["Mitte", "Kreuzberg"],
+    "Múnich": ["Altstadt", "Schwabing"],
+    "Hamburgo": ["Altstadt", "St. Pauli"]
+  }
+}
